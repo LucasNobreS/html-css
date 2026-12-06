@@ -57,3 +57,11 @@ Página artigos.html com estado vazio real, sem artigos fictícios. Para publica
 Atualização 10/11/2026: fotos reais em WebP responsivo; retrato prioritário e foto interna com lazy loading. Seis perguntas do PDF adaptadas após conferência em fontes oficiais. Seção acadêmica reduzida a atualização profissional, sem destaque da palestra sobre defesa médica. Submeter redação jurídica adaptada à profissional antes do lançamento público.
 
 Correção da cliente em 10/11/2026: 2023 ouvinte; 2024 palestrante convidada; 2025 IMKN ouvinte; 2026 IMKN apresentação de trabalho científico. Publicação de artigo em livro prevista para o primeiro semestre de 2027. Título do trabalho científico não informado.
+
+## Artigo publicado — 06/12/2026
+- Nova página: negativa-cobertura-plano-de-saude.html ("Negativa de cobertura pelo plano de saúde: quando é abusiva e o que fazer"), a partir do .docx enviado. Incluída em sitemap.xml e listada em artigos.html (o estado "em breve" foi substituído pelo card do artigo; descrição da página atualizada).
+- Texto preservado. Alterações apenas de forma: corrigido "ampliaável" para "ampliável"; os cinco requisitos do STF viraram lista (i) a (v); os quatro passos viraram lista numerada com o início de cada passo em destaque; a linha de contato final do documento foi substituída pelo bloco de contato padrão do site; adicionados aviso informativo e lista de fontes oficiais (as quatro já linkadas no texto).
+- Não inseridos: data de publicação (não consta no documento; informar a real para incluir datePublished no JSON-LD e a data visível), site www.missioadvocacia.com.br, e-mail tamyris.missio@gmail.com e "Sorocaba/SP" (divergem do restante do site e não foram solicitados).
+- Assim como as demais páginas desta versão privada, o artigo mantém noindex,nofollow e canonical do endereço atual. Ao lançar no domínio definitivo, atualizar canonical, og:url e sitemap e remover o noindex.
+- Para conferir pela autora: o CDC "incide integralmente" nos planos de saúde (a Súmula 608 do STJ exclui os planos de autogestão); "advogado especializado em Direito Médico" (avaliar a redação frente às regras de publicidade da OAB, já que consta pós-graduação).
+- Revisar também a redação jurídica antes do lançamento público; decisão do STF na ADI 7.265 confirmada com data de 18/09/2025 em fonte oficial.
